@@ -1,0 +1,38 @@
+# Only the addon itself goes to GitHub: everything is ignored unless listed below.
+/*
+
+# the addon
+!/Rollsy.toc
+!/Bindings.xml
+!/Core/
+!/Data/
+!/Services/
+!/Sockets/
+!/UI/
+!/Media/
+!/README.md
+!/CHANGELOG.md
+!/LICENSE
+
+# pictures for the README (not part of the addon)
+!/docs/
+
+# repo housekeeping, the CurseForge packager's settings, and the GitHub release workflow
+!/.gitignore
+!/.gitattributes
+!/.pkgmeta
+!/.github/
+
+# never, even inside the addon folders
+.DS_Store
+Thumbs.db
+desktop.ini
+*.psd
+*.kra
+*.xcf
+*.tmp
+*.bak
+*~
+
+# (stays local: art/ source pictures, tools/ tests and build scripts,
+#  and brainstorming/ notes and plans)

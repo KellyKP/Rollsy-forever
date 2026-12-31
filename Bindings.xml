@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="ROLLSY_TOGGLE" category="Rollsy">
+		Rollsy_Toggle()
+	</Binding>
+</Bindings>

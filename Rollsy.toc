@@ -1,0 +1,74 @@
+## Interface: 16001
+## Title: Rollsy
+## Notes: Your friendly loot companion. Need, Greed or Pass advice with a reason, a wishlist, and loot plans for your group.
+## Author: Stellar Kaiju
+## Version: @project-version@
+## Category: Loot
+## X-License: MIT
+## X-Website: https://github.com/KellyKP/Rollsy-forever
+## SavedVariables: RollsyDB
+## SavedVariablesPerCharacter: RollsyCharDB
+## IconTexture: Interface\AddOns\Rollsy\Media\Minimap
+## AddonCompartmentFunc: Rollsy_OnAddonCompartmentClick
+
+Core\Init.lua
+Core\Debug.lua
+Core\Registry.lua
+Core\Events.lua
+Core\Database.lua
+Core\Configuration.lua
+Core\Lifecycle.lua
+
+Data\LootTables.lua
+Data\MoreLoot.lua
+Data\ItemNames.lua
+
+Services\ItemInformation.lua
+Services\ItemNames.lua
+Services\Suitability.lua
+Services\CharacterInformation.lua
+Services\WeaponPreferences.lua
+Services\Professions.lua
+Services\Earnings.lua
+Services\PartyRoster.lua
+Services\Rolls.lua
+Services\LootResults.lua
+Services\Communication.lua
+Services\Notifications.lua
+Services\LootLibrary.lua
+
+UI\Components.lua
+UI\Sounds.lua
+UI\Theme.lua
+UI\Dice.lua
+UI\Sparkle.lua
+UI\Gamepad.lua
+UI\Popups.lua
+UI\Window.lua
+
+Sockets\Advisor\EquipmentComparison.lua
+Sockets\Advisor\Recommendation.lua
+Sockets\Advisor\UI.lua
+Sockets\PartyAwareness\Init.lua
+Sockets\AutoRoll\Automation.lua
+Sockets\LootHistory\Init.lua
+Sockets\WinnerNotifications\Init.lua
+Sockets\PerfectRoll\Init.lua
+Sockets\Wishlist\Init.lua
+Sockets\LootFeed\Init.lua
+Sockets\GroupPlanning\Groups.lua
+Sockets\GroupPlanning\Synchronization.lua
+Sockets\GroupPlanning\UI.lua
+Sockets\Lootmaster\Init.lua
+Sockets\Agreements\Init.lua
+Sockets\Requests\Init.lua
+
+UI\Keybinds.lua
+UI\Settings.lua
+UI\Minimap.lua
+UI\ModeText.lua
+UI\Wheel.lua
+UI\LootWindow.lua
+UI\LootMarks.lua
+UI\DungeonJournal.lua
+UI\Commands.lua
